@@ -1,36 +1,24 @@
-
 # 🎓 Student Result Management System
 
-A Mini Project developed using **C Programming Language**.
+## 📌 Mini Project (C Language)
 
-## 📌 Project Overview
+**Student Result Management System** is a C language mini project designed to manage student academic records efficiently. It helps users store student details, calculate marks, percentages, grades, and determine pass/fail results.
 
-The Student Result Management System is a C-based application designed to manage student academic records. It helps users add student details, store subject-wise marks, calculate total marks, percentages, grades, and determine pass/fail results.
-
-## 🎯 Project Objectives
-
-- Manage student records.
-- Store subject-wise marks.
-- Calculate total marks and percentage.
-- Assign grades automatically.
-- Determine Pass or Fail results.
-- Search and update student information.
+## 💻 Programming Language
+- C Programming
 
 ## ✨ Features
 
-1. Add a New Student Record
+1. Add New Student Record
 2. Display All Student Records
 3. Search Student by Roll Number or Student ID
 4. Update Subject-wise Marks
-5. Display Overall Class Result
-6. Exit the System
-
-## 🛠️ Technologies Used
-
-- Programming Language: C
-- Compiler: GCC
-- Code Editor: Visual Studio Code
-- Concepts: Structures, Arrays, Functions, Loops and Conditional Statements.
+5. Calculate Total Marks
+6. Calculate Percentage
+7. Assign Grades Automatically
+8. Check Pass/Fail Status
+9. Display Overall Class Result
+10. Find Class Topper
 
 ## 📚 Subjects
 
@@ -40,62 +28,76 @@ The Student Result Management System is a C-based application designed to manage
 - English
 - Computer Science
 
+## ⚙️ C Programming Concepts Used
+
+- Structures (`struct`)
+- Arrays
+- Functions
+- Loops
+- Conditional Statements
+- Pointers
+- String Handling
+- Input Validation
+
 ## 📊 Grading System
 
 | Percentage | Grade |
 |---|---|
 | 90% and above | A+ |
-| 80% - 89% | A |
-| 70% - 79% | B |
-| 60% - 69% | C |
-| 50% - 59% | D |
-| 40% - 49% | E |
+| 80% – 89% | A |
+| 70% – 79% | B |
+| 60% – 69% | C |
+| 50% – 59% | D |
+| 40% – 49% | E |
 | Below 40% | F |
 
-**Note:** A student must score at least 40 marks in every subject to pass.
+**Note:** A student fails if they score below 40 in any subject.
 
 ## ▶️ How to Run the Project
 
-### Step 1: Compile the Program
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Compile the program:
 
 ```bash
 gcc student_result_management.c -o student_result_management
 ```
 
-### Step 2: Run the Program
-
-For Windows:
-
-```bash
-.\student_result_management.exe
-```
-
-For Linux:
+5. Run the program:
 
 ```bash
 ./student_result_management
 ```
 
-## 📸 Project Output
+For Windows:
 
-![Student Result Management System Output](Screenshot%202026-11-30%20202136.png)
+```bash
+student_result_management.exe
+```
+
+## 👥 Team Members
+
+| Sl. No. | Name | Role |
+|---|---|---|
+| 1 | Naz Yashmin | Team Member |
+| 2 | Souyomojit Haldar | Team Member |
+| 3 | Bristi Ghosh | Team Member |
+| 4 | Riya Khamaru | Team Member |
+
+## 🎯 Project Objective
+
+The main objective of this project is to understand the practical implementation of C programming concepts and develop a simple student record management application.
 
 ## 📁 Project Files
 
-- `student_result_management.c` - Main source code
-- `README.md` - Project documentation
-- `Mini_Project_Report_with_Page_Numbers_and_TOC.docx` - Project report
-- `Screenshot 2026-11-30 202136.png` - Program output screenshot
+- `student_result_management.c` – Main C source code
+- `README.md` – Project documentation
+- `Mini_Project_Report.docx` – Project report
+- `Screenshot.png` – Program output screenshot
 
-## 👩‍💻 Developed By
+## 👩‍💻 Developed As
 
-**Student Name:** Bristi Ghosh
+**C Programming Mini Project**
 
-**Project Title:** Student Result Management System
-
-**Language:** C Programming
-
----
-
-⭐ Thank you for visiting my project repository!
-
+**Department:** Computer Science and Engineering
